@@ -6,9 +6,7 @@ To understand task synchronization and shared data protection in FreeRTOS using 
 
 ## IDE Screenshot
 
-[View IDE Screenshot](images/EX12-IDE.png)
-
-![IDE Screenshot](images/EX12-IDE.png)
+![IDE Screenshot](image/EX12-IDE.png)
 
 ## Serial Monitor Output
 
