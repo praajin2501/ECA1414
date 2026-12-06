@@ -6,7 +6,10 @@ To create and execute multiple tasks using FreeRTOS, understand different task s
 
 ## IDE Screenshot
 
+[View IDE Screenshot](images/EX11-IDE.png)
+
 ![IDE Screenshot](images/EX11-IDE.png)
+
 
 ## Serial Monitor Output
 
