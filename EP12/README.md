@@ -10,9 +10,7 @@ To understand task synchronization and shared data protection in FreeRTOS using 
 
 ## Serial Monitor Output
 
-[View Serial Monitor Output](images/EX12-SERIAL.png)
-
-![Serial Monitor Output](images/EX12-SERIAL.png)
+![Serial Monitor](image/EX11-SERIAL.png)
 
 ## Result
 
