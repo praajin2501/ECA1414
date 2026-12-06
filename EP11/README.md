@@ -10,7 +10,7 @@ To create and execute multiple tasks using FreeRTOS, understand different task s
 
 ## Serial Monitor Output
 
-![Serial Monitor](images/EX11-SERIAL.png)
+![Serial Monitor](image/EX11-SERIAL.png)
 
 ## Result
 
