@@ -4,48 +4,48 @@
 
 To implement inter-task communication in FreeRTOS using message queues, mailboxes, and stream buffers through the Producer–Consumer model.
 
-## Part 1: Message Queues
+## Part A: Message Queues
 
 ### IDE Screenshot
 
-[View IDE Screenshot](images/EX13-QUEUE-IDE.png)
+[View Part A IDE Screenshot](images/EP13_PART_A-IDE.png)
 
-![Message Queue IDE](images/EX13-QUEUE-IDE.png)
+![Part A IDE Screenshot](images/EP13_PART_A-IDE.png)
 
 ### Serial Monitor Output
 
-[View Serial Monitor Output](images/EX13-QUEUE-SERIAL.png)
+[View Part A Serial Output](images/EP13_PART_A-SERIAL.png)
 
-![Message Queue Output](images/EX13-QUEUE-SERIAL.png)
+![Part A Serial Output](images/EP13_PART_A-SERIAL.png)
 
-## Part 2: Mailboxes
+## Part B: Mailboxes
 
 ### IDE Screenshot
 
-[View IDE Screenshot](images/EX13-MAILBOX-IDE.png)
+[View Part B IDE Screenshot](images/EP13_PART_B-IDE.png)
 
-![Mailbox IDE](images/EX13-MAILBOX-IDE.png)
+![Part B IDE Screenshot](images/EP13_PART_B-IDE.png)
 
 ### Serial Monitor Output
 
-[View Serial Monitor Output](images/EX13-MAILBOX-SERIAL.png)
+[View Part B Serial Output](images/EP13_PART_B-SERIAL.png)
 
-![Mailbox Output](images/EX13-MAILBOX-SERIAL.png)
+![Part B Serial Output](images/EP13_PART_B-SERIAL.png)
 
-## Part 3: Stream Buffers (Pipes)
+## Part C: Stream Buffers (Pipes)
 
 ### IDE Screenshot
 
-[View IDE Screenshot](images/EX13-STREAM-IDE.png)
+[View Part C IDE Screenshot](images/EP13_PART_C-IDE.png)
 
-![Stream Buffer IDE](images/EX13-STREAM-IDE.png)
+![Part C IDE Screenshot](images/EP13_PART_C-IDE.png)
 
 ### Serial Monitor Output
 
-[View Serial Monitor Output](images/EX13-STREAM-SERIAL.png)
+[View Part C Serial Output](images/EP13_PART_C-SERIAL.png)
 
-![Stream Buffer Output](images/EX13-STREAM-SERIAL.png)
+![Part C Serial Output](images/EP13_PART_C-SERIAL.png)
 
 ## Result
 
-Successfully implemented and demonstrated inter-task communication using message queues, mailboxes, and stream buffers in FreeRTOS through the Producer–Consumer model.
+Successfully implemented inter-task communication using message queues, mailboxes, and stream buffers in FreeRTOS through the Producer–Consumer model.
