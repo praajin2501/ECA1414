@@ -6,4 +6,4 @@
 
 ### Serial monitor
 
-[Serial monitor](images/EP14-SERIAL.png) ([image](images/EP14-SERIAL.png))
+[IDE Screenshot](./Ex14/images/EX14-IDE.png)
