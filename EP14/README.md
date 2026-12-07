@@ -2,7 +2,7 @@
 
 ### IDE Screenshot
 
-[IDE Screenshot](images/EP14-IDE.png)
+[IDE Screenshot](EP14/images/EP14-IDE.png) ([image](EP14/images/EP14-IDE.png))
 
 ### Serial monitor
 
