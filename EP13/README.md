@@ -8,7 +8,7 @@ To implement inter-task communication in FreeRTOS using message queues, mailboxe
 
 ### IDE Screenshot
 
-![Part A IDE Screenshot](images/EP13_PART_A-IDE.png)
+![IDE Screenshot](image/EX13_PART_A-IDE.png)
 
 ### Serial Monitor Output
 
