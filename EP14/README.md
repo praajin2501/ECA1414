@@ -2,7 +2,7 @@
 
 ### IDE Screenshot
 
-![IDE arduino_ide_eventgroup](./images/EP14-IDE.png)
+![IDE Screenshot](./images/EX14-IDE.png)
 
 ### Serial monitor
 
