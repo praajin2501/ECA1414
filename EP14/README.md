@@ -2,7 +2,8 @@
 
 ### IDE Screenshot
 
-![IDE Screenshot](./images/EP14-IDE.png)
+![IDE Screenshot](https://raw.githubusercontent.com/praajin2501/ECA1414/main/EP14/images/EP14-IDE.png)
+
 ### Serial monitor
 
 [Serial monitor](./images/EP14-SERIAL.png) ([image](./images/EP14-SERIAL.png))
