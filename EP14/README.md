@@ -2,8 +2,12 @@
 
 ### IDE Screenshot
 
-[IDE Screenshot](EP14/images/EP14-IDE.png) ([image](EP14/images/EP14-IDE.png))
+[IDE Screenshot](./images/EP14-IDE.png) ([image](./images/EP14-IDE.png))
+
+![IDE Screenshot](./images/EP14-IDE.png)
 
 ### Serial monitor
 
-[IDE Screenshot](./Ex14/images/EX14-IDE.png)
+[Serial monitor](./images/EP14-SERIAL.png) ([image](./images/EP14-SERIAL.png))
+
+![Serial monitor](./images/EP14-SERIAL.png)
