@@ -12,21 +12,15 @@ To implement inter-task communication in FreeRTOS using message queues, mailboxe
 
 ### Serial Monitor Output
 
-[View Part A Serial Output](images/EP13_PART_A-SERIAL.png)
-
 ![Part A Serial Output](images/EP13_PART_A-SERIAL.png)
 
 ## Part B: Mailboxes
 
 ### IDE Screenshot
 
-[View Part B IDE Screenshot](images/EP13_PART_B-IDE.png)
-
 ![Part B IDE Screenshot](images/EP13_PART_B-IDE.png)
 
 ### Serial Monitor Output
-
-[View Part B Serial Output](images/EP13_PART_B-SERIAL.png)
 
 ![Part B Serial Output](images/EP13_PART_B-SERIAL.png)
 
@@ -34,13 +28,9 @@ To implement inter-task communication in FreeRTOS using message queues, mailboxe
 
 ### IDE Screenshot
 
-[View Part C IDE Screenshot](images/EP13_PART_C-IDE.png)
-
 ![Part C IDE Screenshot](images/EP13_PART_C-IDE.png)
 
 ### Serial Monitor Output
-
-[View Part C Serial Output](images/EP13_PART_C-SERIAL.png)
 
 ![Part C Serial Output](images/EP13_PART_C-SERIAL.png)
 
